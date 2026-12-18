@@ -38,6 +38,12 @@ reward sampled across chain history.
 
 ## On-chain: QmsPulseRegistry
 
+**Deployed on QMS Testnet 2 (chain ID 19480), 18 Dec 2026:**
+
+- Contract: [`0x6e0c41aCd805237caFc24D913526cfe59314ba89`](https://testnet.qmsscan.io/address/0x6e0c41aCd805237caFc24D913526cfe59314ba89)
+- Deploy tx: [`0x6e15b1a029c4a95c57a0343067d75353e9b8910241a24f3f2258ab19ba576712`](https://testnet.qmsscan.io/tx/0x6e15b1a029c4a95c57a0343067d75353e9b8910241a24f3f2258ab19ba576712) (block 159,151)
+- Deployment record: `contracts/deployment.json`
+
 `contracts/QmsPulseRegistry.sol` is a small public registry anyone can call to
 anchor an observatory snapshot on QMS itself:
 `recordSnapshot(blockNumber, finalizedBlock, burntTotal)` with validation

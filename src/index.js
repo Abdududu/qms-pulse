@@ -128,7 +128,7 @@ footer{color:var(--mut);font-size:13px;margin-top:40px;border-top:1px solid var(
 <div class="card"><h3>Open JSON API</h3><p><code>GET /api/pulse</code> — height, finalized height, lag, reward split, last 30 blocks.<br><code>GET /api/decay</code> — miner reward sampled across history.<br>Free, no key, CORS open.</p></div>
 </div>
 
-<footer>QMS Pulse · chain ID 19480 · RPC <code>rpc.testnet.qms.finance</code> · data from <a href="https://testnet.qmsscan.io">testnet.qmsscan.io</a> · Testnet reward amounts are placeholder parameters, not final tokenomics. Built by <a href="https://github.com/Abdududu">Abdududu</a> for the QMS Builder Program Cohort II.</footer>
+<footer>QMS Pulse · chain ID 19480 · RPC <code>rpc.testnet.qms.finance</code> · data from <a href="https://testnet.qmsscan.io">testnet.qmsscan.io</a> · Testnet reward amounts are placeholder parameters, not final tokenomics. Built by <a href="https://github.com/Abdududu">Abdududu</a> for the QMS Builder Program Cohort II.<br>On-chain: <b>QmsPulseRegistry</b> deployed on QMS Testnet 2 at <a href="https://testnet.qmsscan.io/address/0x6e0c41aCd805237caFc24D913526cfe59314ba89"><code>0x6e0c41aCd805237caFc24D913526cfe59314ba89</code></a> (block 159,151 · <a href="https://testnet.qmsscan.io/tx/0x6e15b1a029c4a95c57a0343067d75353e9b8910241a24f3f2258ab19ba576712">deploy tx</a>) — anchors observatory snapshots on-chain. Source: <a href="https://github.com/Abdududu/qms-pulse">github.com/Abdududu/qms-pulse</a>.</footer>
 </div>
 <script>
 const fmt=n=>n==null?"—":Number(n).toLocaleString("en-US");

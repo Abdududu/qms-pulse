@@ -1,0 +1,11 @@
+{
+  "contractName": "QmsPulseRegistry",
+  "address": "0x6e0c41aCd805237caFc24D913526cfe59314ba89",
+  "deployTxHash": "0x6e15b1a029c4a95c57a0343067d75353e9b8910241a24f3f2258ab19ba576712",
+  "blockNumber": 159151,
+  "deployer": "0x5573b64885d9E1EAA0b51726ECa6D4e05905fc7a",
+  "chainId": 19480,
+  "rpc": "https://rpc.testnet.qms.finance",
+  "explorer": "https://testnet.qmsscan.io/address/0x6e0c41aCd805237caFc24D913526cfe59314ba89",
+  "deployedAt": "2026-12-18T16:13:34.750Z"
+}
