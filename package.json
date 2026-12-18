@@ -1,0 +1,9 @@
+{
+  "name": "qms-pulse",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Live block rewards & finality observatory for QMS Testnet 2",
+  "scripts": { "dev": "wrangler dev", "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4.0.0" }
+}
